@@ -17,26 +17,26 @@
 
     <link rel="stylesheet" href="style.css">
 
-    <title>2025 Girocleta Wrapped</title>
+    <title>2026 Girocleta Wrapped</title>
 
     <meta name="description" content="Descobreix les teves estadístiques amb girocleta d'aquest any">
 
     <!-- Facebook Meta Tags -->
-    <meta property="og:title" content="2025 Girocleta Wrapped">
+    <meta property="og:title" content="2026 Girocleta Wrapped">
     <meta property="og:description" content="Descobreix les teves estadístiques amb girocleta d'aquest any">
     <meta property="og:image" content="https://cataluna.cat/girocleta-wrapped/imgs/og-card.png">
     <meta property="og:url" content="https://cataluna.cat/girocleta-wrapped/">
-    <meta property="og:site_name" content="2025 Girocleta Wrapped">
+    <meta property="og:site_name" content="2026 Girocleta Wrapped">
     <meta property="og:type" content="article">
 
     <!-- Twitter Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="2025 Girocleta Wrapped">
+    <meta name="twitter:title" content="2026 Girocleta Wrapped">
     <meta name="twitter:description" content="Descobreix les teves estadístiques amb girocleta d'aquest any">
     <meta name="twitter:image" content="https://cataluna.cat/girocleta-wrapped/imgs/og-card.png">
     <!-- Meta Tags Generated via https://toolsaday.com -->
     <meta name="keywords"
-        content="girona, girocleta wrapped 2025, girocleta luna, girocleta estadistiques, girocleta resum">
+        content="girona, girocleta wrapped 2026, girocleta luna, girocleta estadistiques, girocleta resum">
     <meta name="author" content="Luna Moreno">
 
     <!-- UMAMI -->
@@ -99,7 +99,7 @@
         ctx.fillText(pNom, canvas.width / 2, 160 * 2);
         ctx.font = 'bold 100px Rubik';
         //ctx.font = 'bold 300px Rubik';
-        ctx.fillText('2025', canvas.width / 2, 160);
+        ctx.fillText('2026', canvas.width / 2, 160);
         //ctx.fillText('2024', canvas.width/2, 300);
         ctx.font = 'bold 80px Rubik';
         //ctx.font = 'bold 150px Rubik';
@@ -127,7 +127,7 @@
         ctx.fillText('luna.lgbt/girocleta', hMargin - 50, canvas.height - 100); // Posición en la parte inferior derecha
         // Dibujar el @
         ctx.textAlign = 'right';
-        ctx.fillText('#girocletaWrapped2025', canvas.width - hMargin + 50, canvas.height - 100); // Posición en la parte inferior izquierda
+        ctx.fillText('#girocletaWrapped2026', canvas.width - hMargin + 50, canvas.height - 100); // Posición en la parte inferior izquierda
 
         var imgSrc = canvas.toDataURL();
         document.getElementById(pId + 'Img').src = imgSrc
@@ -151,7 +151,7 @@
 
     </script>
     <header class="headline" id="0">
-        <h1>2025 Girocleta Wrapped</h1>
+        <h1>2026 Girocleta Wrapped</h1>
         <h2>Resum del teu any amb Girocleta</h2>
         <label for="username">Introdueix el teu nom:</label>
         <input type="text" id="username" name="your_name" required minlength="1" maxlength="120"
@@ -450,7 +450,7 @@
                         ScrollReveal().reveal('span', { duration: 1000, delay: 500, interval: 500, scale: 0.85, reset: true });
                         
                         document.getElementById("twitter-button").setAttribute("data-text", 
-                        `El meu resum del 2025 amb Girocleta:\n\n- He fet ${fullDictionary.length} viatges\n- He recorregut ${(distanciaTotal / 1000).toFixed(2)} km\n- He pedalat ${(totalHores / 60 / 60).toFixed(0)} hores\n\nSi vols conèixer el teu resum, visita `)
+                        `El meu resum del 2026 amb Girocleta:\n\n- He fet ${fullDictionary.length} viatges\n- He recorregut ${(distanciaTotal / 1000).toFixed(2)} km\n- He pedalat ${(totalHores / 60 / 60).toFixed(0)} hores\n\nSi vols conèixer el teu resum, visita `)
                         generateTwitterButton()
                         umami.track('Resum generat', { 'name': username.value, 'hores' :  totalHores / 60 / 60, 'distancia' : distanciaTotal / 1000, 'viatges' : fullDictionary.length});
 
@@ -471,7 +471,7 @@
     <resultats>
         <section id="1">
             <h2>Comencem amb els números grans</h2>
-            <h2><span id='nom_usuari'></span>, has fet un total de <span id="viatges_totals"></span> viatges aquest 2025
+            <h2><span id='nom_usuari'></span>, has fet un total de <span id="viatges_totals"></span> viatges aquest 2026
             </h2>
             <h3>Són un total de <span id="hores_totals"></span> hores i <span id="minuts_totals"></span> minuts
                 pedalats, o <span id="distancia_total"></span> km. Enhorabona!</h3>
@@ -484,22 +484,22 @@
         </section>
         <section id="3">
             <h2>Observem amb deteniment els viatges</h2>
-            <h2>El teu viatge més ràpid el vas fer <span id="viatge_mes_llarg"></span>. Això és una velocitat de <span id="velocitat_max"></span> km/h, impressionant!</h2>
-            <h3>I el més lent va ser <span id="viatge_mes_curt"></span>. Amb calma, no?</h3>
+            <h2>El teu viatge més ràpid el vas fer <info id="viatge_mes_llarg"></info>. Això és una velocitat de <info id="velocitat_max"></info> km/h, impressionant!</h2>
+            <h3>I el més lent va ser <info id="viatge_mes_curt"></info>. Amb calma, no?</h3>
         </section>
         <section id="4">
-            <h2>Deixem els viatges. A la xarxa de Girocleta hi ha aproximadament 790 bicicletes</h2>
+            <h2>Deixem els viatges. A la xarxa de Girocleta hi ha aproximadament <span>800</span> bicicletes</h2>
             <h2>De les quals n'has fet servir <span id="bicicletes_usades"></span> models diferents</h2>
             <h3>Però clarament, tenies una preferida: la <span id="bicicleta_max"></span>, que vas fer servir un total de <span id="bicicleta_max_usos"></span> vegades. Casualitat?</h3>
         </section>
         <section id="5">
             <h2>Si tens l'abonament anual, pagues <span>30</span> € a l'any</h2>
-            <h2>Cada dia de viatge està valorat en <span>2</span> € i, comptant que has viatjat <span id='dies_us'></span> dies diferents, el valor total és de <span id='valor_total'></span> €</h2>
+            <h2>Cada dia de viatge està valorat en <span>2</span> € i, comptant que has viatjat <info id="dies_us"></info> dies diferents, el valor total és de <span id='valor_total'></span> €</h2>
             <h3 id='text_amortitzat'></h3>
         </section>
         <section id="6">
             <h2>Per últim, deixa'm endevinar una cosa: crec que sé on vius, <span id='nom_usuari_2'></span>.</h2>
-            <h2>No t'espantis, és broma, però segur que vius a prop de <span id="parada_max"></span> perquè has fet servir aquesta estació <span id='parada_max_num'></span> vegades el 2025</h2>
+            <h2>No t'espantis, és broma, però segur que vius a prop de <span id="parada_max"></span> perquè has fet servir aquesta estació <span id='parada_max_num'></span> vegades el 2026</h2>
             <h3>He encertat?</h3>
         </section>
         <section id="6">
@@ -521,7 +521,7 @@
                 // Set the link to the image so that when clicked, the image begins downloading
                 a.href = dataURL
                 // Specify the image filename
-                a.download = 'girocleta-wrapped-2025.jpeg';
+                a.download = 'girocleta-wrapped-2026.jpeg';
                 // Click on the link to set off download
                 a.click();
             }
@@ -554,7 +554,7 @@
                 <button data-umami-event="Descarrega Horizontal" type="button" style="width: 100%;" onclick="downloadImage('myCanvasH')">Descarrega ↓</button>
             </div>
             <a data-umami-event="Compartit a twitter" id="twitter-button" class="twitter-share-button" href="https://twitter.com/intent/tweet" target="_blank" data-size="large"
-                data-via="girocletaBOT" data-hashtags="girocletaWrapped2025" data-lang="en"
+                data-via="girocletaBOT" data-hashtags="girocletaWrapped2026" data-lang="en"
                 data-text="custom share text" data-dnt="true">
                 Tweet
             </a>

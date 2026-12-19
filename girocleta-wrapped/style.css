@@ -105,14 +105,12 @@ section {
 }
 
 span {
-    font-weight: 700;
-    font-size: xxx-large;
     font-weight: 900;
-    letter-spacing: 3px;
+    font-size: xx-large;
 }
 
 [data-scroll] {
-    transition: opacity 1s;
+    transition: opacity 0.3s;
 }
 
 [data-scroll="in"] {
